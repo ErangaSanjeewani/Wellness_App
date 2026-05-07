@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/habitTrackerFragment">
+
+    <fragment
+        android:id="@+id/habitTrackerFragment"
+        android:name="com.wellness.tracker.ui.habittracker.HabitTrackerFragment"
+        android:label="@string/habit_tracker_title"
+        tools:layout="@layout/fragment_habit_tracker" />
+
+    <fragment
+        android:id="@+id/moodJournalFragment"
+        android:name="com.wellness.tracker.ui.moodjournal.MoodJournalFragment"
+        android:label="@string/mood_journal_title"
+        tools:layout="@layout/fragment_mood_journal" />
+
+    <fragment
+        android:id="@+id/settingsFragment"
+        android:name="com.wellness.tracker.ui.settings.SettingsFragment"
+        android:label="@string/settings_title"
+        tools:layout="@layout/fragment_settings" />
+
+    <fragment
+        android:id="@+id/moodChartFragment"
+        android:name="com.wellness.tracker.ui.moodjournal.MoodChartFragment"
+        android:label="@string/mood_chart"
+        tools:layout="@layout/fragment_mood_chart" />
+
+</navigation>

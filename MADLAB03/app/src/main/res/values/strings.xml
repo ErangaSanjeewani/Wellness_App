@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">WellnessTracker</string>
+    
+    <!-- Bottom Navigation -->
+    <string name="nav_habit_tracker">Habits</string>
+    <string name="nav_mood_journal">Mood</string>
+    <string name="nav_settings">Settings</string>
+    
+    <!-- Habit Tracker Fragment -->
+    <string name="habit_tracker_title">Habit Tracker</string>
+    <string name="habit_tracker_description">Track your daily habits and build positive routines</string>
+    
+    <!-- Mood Journal Fragment -->
+    <string name="mood_journal_title">Mood Journal</string>
+    <string name="mood_journal_description">Record your daily mood and emotions</string>
+    
+    <!-- Settings Fragment -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_description">Customize your wellness experience</string>
+    
+    <!-- Widget -->
+    <string name="widget_description">Shows today\'s habit completion progress</string>
+    
+    <!-- Mood Journal -->
+    <string name="mood_prompt">How are you feeling?</string>
+    <string name="mood_history">Mood History</string>
+    <string name="log_mood">Log mood</string>
+    <string name="share_mood">Share</string>
+    <string name="share_mood_title">Share Mood Summary</string>
+    <string name="mood_share_text">My mood summary this week: %1$s. Tracked with WellnessTracker!</string>
+    <string name="mood_share_empty">No mood entries this week. Start tracking with WellnessTracker!</string>
+    
+    <!-- Hydration Reminder -->
+    <string name="hydration_reminder_title">Hydration Reminder</string>
+    <string name="hydration_reminder_description">Get periodic reminders to stay hydrated</string>
+    <string name="reminder_interval_label">Reminder Interval</string>
+    <string name="interval_minutes">%1$d minutes</string>
+    <string name="notification_permission_required">Notification permission is required for reminders</string>
+    
+    <!-- Theme -->
+    <string name="theme_title">Theme</string>
+    <string name="theme_description">Light/Dark mode follows system settings</string>
+    
+    <!-- Notifications -->
+    <string name="hydration_notification_title">Time to Hydrate!</string>
+    <string name="hydration_notification_text">Don\'t forget to drink a glass of water.</string>
+    
+    <!-- Widget -->
+    <string name="widget_title">Today\'s Habit Progress</string>
+    <string name="widget_no_habits">No habits for today</string>
+    <string name="widget_habits_completed">%1$d/%2$d habits completed</string>
+    <string name="widget_keep_going">Keep going!</string>
+    <string name="widget_perfect_day">Perfect day! 🌟</string>
+    <string name="widget_great_job">Great job! 👏</string>
+    <string name="widget_good_start">Good start! 💪</string>
+    <string name="widget_start_today">Start your habits today!</string>
+    
+    <!-- Mood Chart -->
+    <string name="mood_chart">Mood Chart</string>
+    
+    <!-- Dialog -->
+    <string name="add_new_habit">Add New Habit</string>
+    <string name="habit_title_hint">Habit Title</string>
+    <string name="habit_description_hint">Description (optional)</string>
+    <string name="title_required">Title is required</string>
+    <string name="cancel">Cancel</string>
+    <string name="save">Save</string>
+    
+    <!-- Mood Dialog -->
+    <string name="log_your_mood">Log Your Mood</string>
+    <string name="select_mood">Select your mood:</string>
+    <string name="add_note_optional">Add a note (optional)</string>
+    
+    <!-- Delete -->
+    <string name="delete_habit">Delete habit</string>
+    <string name="delete_mood_entry">Delete mood entry</string>
+</resources>

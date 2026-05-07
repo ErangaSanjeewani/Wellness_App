@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    
+    <!-- Material Design 3 Seed Color -->
+    <color name="seed">#6750A4</color>
+    
+    <!-- Widget Colors -->
+    <color name="widget_text_primary">#FFFFFF</color>
+    <color name="widget_text_accent">#D0BCFF</color>
+    <color name="widget_text_secondary">#CAC4D0</color>
+    <color name="widget_background">#4F378B</color>
+    
+    <!-- Mood Chart Colors -->
+    <color name="background_color">#FFFBFE</color>
+    <color name="primary_text_color">#1C1B1F</color>
+    <color name="secondary_text_color">#49454F</color>
+</resources>
